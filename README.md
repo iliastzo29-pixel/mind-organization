@@ -53,8 +53,6 @@ Notes link to each other. A deadline points to the decision that created it, the
 
 ![Knowledge counters](docs/screenshots/real-knowledge.png)
 
-![Road to the first import](docs/screenshots/real-roadmap.png)
-
 
 ## Customers and competitors
 
